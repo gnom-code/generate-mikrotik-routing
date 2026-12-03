@@ -95,8 +95,6 @@ declare -A SERVICE_PROFILE=(
   [instagram]="de"
   [openai]="de"
   [other]="de"
-  [pornhub]="de"
-  [xhamster]="de"
   [telegram]="de"
   [youtube]="de"
 
